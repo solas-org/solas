@@ -1,13 +1,13 @@
 <Solution>
-  <Project Path="Audio/Audio.csproj" />
-  <Project Path="Build/Build.csproj" />
-  <Project Path="Core/Core.csproj" />
-  <Project Path="Docs/Docs.csproj" />
-  <Project Path="Editor/Editor.csproj" />
-  <Project Path="Input/Input.csproj" />
-  <Project Path="Physics/Physics.csproj" />
-  <Project Path="Render/Render.csproj" />
-  <Project Path="Solas/Solas.csproj" />
-  <Project Path="SourceGenerators/SourceGenerators.csproj" />
-  <Project Path="Transform/Transform.csproj" />
+  <Project Path="src/Audio/Audio.csproj" />
+  <Project Path="src/Build/Build.csproj" />
+  <Project Path="src/Core/Core.csproj" />
+  <Project Path="docs/Docs.csproj" />
+  <Project Path="src/Editor/Editor.csproj" />
+  <Project Path="src/Input/Input.csproj" />
+  <Project Path="src/Physics/Physics.csproj" />
+  <Project Path="src/Render/Render.csproj" />
+  <Project Path="src/Solas/Solas.csproj" />
+  <Project Path="src/SourceGenerators/SourceGenerators.csproj" />
+  <Project Path="src/Transform/Transform.csproj" />
 </Solution>

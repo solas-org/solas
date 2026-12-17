@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageId>Solas</PackageId>
+        <Version>0.2.3</Version>
+        <Authors>NevskyV</Authors>
+        <Description>High performance open-source .net game engine created specifically for indie devs</Description>
+        <RepositoryUrl>https://github.com/NevskyV/Solas</RepositoryUrl>
+        <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
+        <PackageReadmeFile>README_SIMPLE.md</PackageReadmeFile>
+        <PackageIcon>SolasIcon.png</PackageIcon>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Solas.SourceGenerators"
+                          OutputItemType="Analyzer"
+                          ReferenceOutputAssembly="false"/>
+        <PackageReference Include="Solas.Core"/>
+        <PackageReference Include="Solas.Transform"/>
+
+        <None Include="..\..\.github\README_SIMPLE.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\assets\SolasIcon.png" Pack="true" PackagePath="\"/>
+    </ItemGroup>
+</Project>

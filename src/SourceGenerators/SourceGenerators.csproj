@@ -33,7 +33,7 @@
     </ItemGroup>
     
     <ItemGroup>
-        <None Include="..\README_SIMPLE.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\.github\README_SIMPLE.md" Pack="true" PackagePath="\"/>
         <None Include="SolasSGIcon.png" Pack="true" PackagePath="\"/>
     </ItemGroup>
 </Project>

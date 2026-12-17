@@ -1,11 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>disable</Nullable>
-        <RootNamespace>Solas.Physics</RootNamespace>
-        <GeneratePackageOnBuild>true</GeneratePackageOnBuild> <PackageId>Solas.Physics</PackageId>
+        <RootNamespace>Solas.Audio</RootNamespace>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild> <PackageId>Solas.Audio</PackageId>
         <Version>0.1.0</Version>
         <Authors>NevskyV</Authors>
         <Description>High performance open-source .net game engine created specifically for indie devs</Description>

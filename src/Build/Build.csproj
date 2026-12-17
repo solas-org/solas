@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <OutputType>Exe</OutputType>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>disable</Nullable>
         <RootNamespace>Solas.Build</RootNamespace>
@@ -23,7 +23,7 @@
     <ItemGroup>
         <PackageReference Include="Solas.Core" />
 
-        <None Include="..\README_SIMPLE.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\.github\README_SIMPLE.md" Pack="true" PackagePath="\"/>
         <None Include="SolasBuildIcon.png" Pack="true" PackagePath="\"/>
     </ItemGroup>
 </Project>

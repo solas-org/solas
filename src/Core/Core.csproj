@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>disable</Nullable>
         <RootNamespace>Solas</RootNamespace>
@@ -17,11 +17,10 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <None Include="..\README_SIMPLE.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\.github\README_SIMPLE.md" Pack="true" PackagePath="\"/>
         <None Include="SolasCoreIcon.png" Pack="true" PackagePath="\"/>
         <PackageReference Include="Solas.SourceGenerators"
                           OutputItemType="Analyzer"
                           ReferenceOutputAssembly="false"/>
     </ItemGroup>
 </Project>
-

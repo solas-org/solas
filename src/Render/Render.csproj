@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <RootNamespace>Solas.Render</RootNamespace>
@@ -17,7 +17,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <None Include="..\README.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\.github\README_SIMPLE.md" Pack="true" PackagePath="\"/>
         <PackageReference Include="Silk.NET.Assimp"/>
         <PackageReference Include="SlangShaderSharp"/>
         <PackageReference Include="Solas.Transform"/>
